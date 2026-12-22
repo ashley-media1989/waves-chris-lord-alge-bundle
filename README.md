@@ -62,3 +62,4 @@ Set the CLA-76 attack to its fastest position on drums from day one, and leave i
 Waves and Chris Lord Alge Bundle are trademarks of their respective owners. This page is an independent write-up and is not affiliated with or endorsed by Waves Audio. Plugin behavior may differ between versions.
 
 <!-- m:5294b1dd6b -->
+
